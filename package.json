@@ -1,6 +1,6 @@
 {
   "name": "korean-car-flooding-check",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "차량의 침수차 여부와 폐차·사고 처리 여부를 확인하는 Node.js 라이브러리 | Check whether a Korean vehicle has flood damage or scrapping records.",
   "keywords": [
     "korean",
